@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¡Mis 30 Años! - Invitación</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #1a1a1a; 
+            min-height: 100vh;
+            overflow: hidden; 
+        }
+        
+        .invitacion-container {
+            position: relative;
+            display: inline-block; 
+        }
+        
+        .invitacion-img {
+            max-width: 100vw; 
+            max-height: 100vh; 
+            width: auto;
+            height: auto;
+            display: block;
+        }
+        
+        /* Caja invisible clickeable con cursor de interacción */
+        .qr-clickeable {
+            position: absolute;
+            bottom: 12%; 
+            left: 38%;
+            width: 24%;
+            height: 28%;
+            z-index: 10;
+            cursor: pointer; /* Cambia el cursor a una 'manita' en PC */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="invitacion-container">
+        <img src="invitacion_one_piece.jpg" alt="Invitación 30 Años" class="invitacion-img">
+        
+        <a href="https://www.google.com/maps/place/Manuel+Altamirano+6,+Morelos,+38931+San+Pedro+de+los+Naranjos,+Gto./@20.2257394,-100.9427465,58m/data=!3m1!1e3!4m14!1m7!3m6!1s0x842cc25621b4d1b9:0x75b0ca00e4491b6e!2sManuel+Altamirano+2,+Morelos,+38931+San+Pedro+de+los+Naranjos,+Gto.!3b1!8m2!3d20.2256201!4d-100.9424886!3m5!1s0x842cc256201b8b1f:0x651a631666305290!8m2!3d20.2258383!4d-100.9425793!16s%2Fg%2F11sgzf7s_8!17m2!4m1!1e3!18m1!1e1?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" class="qr-clickeable" target="_blank" rel="noopener noreferrer"></a>
+    </div>
+
+</body>
+</html>
